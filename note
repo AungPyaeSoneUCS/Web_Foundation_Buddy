@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "HTML & CSS"
+git branch -M main
+git remote add origin https://github.com/AungPyaeSoneUCS/Web_Foundation_Buddy.git
+git push -u origin main
